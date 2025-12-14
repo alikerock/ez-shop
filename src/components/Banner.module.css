@@ -1,0 +1,37 @@
+.banner{
+  height: 384px;
+  background: url('/images/banner_bg.jpg') no-repeat center top/cover;  
+  position: relative;
+  z-index: 1;
+  padding-top: 94px;
+}
+.banner:after{
+  content:'';
+  position: absolute;
+  left: 0;
+  right: 0; 
+  bottom: 0;
+  top: 0;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.80) 0%, rgba(0, 0, 0, 0.00) 100%);
+  z-index:-1;
+}
+.banner h2{
+  margin-bottom: 56px;
+  color: #111827;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+}
+.banner p{
+  color: #4B5563;
+  font-size: 18px;
+  line-height: 28px; 
+  margin-bottom: 24px;
+}
+.banner .btn{
+  padding: 12px 32px;
+  border-radius: 8px;
+  background: #3B82F6;
+  color: #fff;
+  font-weight: 500;
+}

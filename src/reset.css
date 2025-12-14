@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,500&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --body:#111827;
+}
+
+/* reset */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+html, body{
+  width: 100%;
+  height: 100%;
+}
+a{
+  color:inherit;
+  text-decoration: none;
+}
+ul, ol{
+  list-style:none;
+}
+img,video{
+  max-width:100%;
+  height:auto;
+  display: block;
+}
+button, input, select, textarea{
+  font:inherit;
+  color:inherit;
+  border:none;
+  background: none;
+  outline:none;
+}
+button{
+  cursor: pointer;
+}
+body{
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color:var(--body);
+}
+
+.hidden{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin:-1px;
+  white-space: nowrap;
+  overflow: hidden;
+  clip:rect(0 0 0 0);
+  clip-path:inset(-50%);
+}

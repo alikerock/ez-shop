@@ -1,0 +1,151 @@
+/* Skeleton UI */
+.sidebar{
+  display: flex;
+  flex-direction: column;
+  gap:24px;
+}
+.skelbox{
+  height: 36px;
+  border-radius:10px;
+  background: linear-gradient(to right, #f2f4f7 25%, #e9ecf1 37%, #f2f4f7 63% );
+  background-size:400% 100%;
+  animation:shimmer 1.3s infinite;    
+}
+.cardSkeleton{
+  height: 260px;
+  border-radius:16px;
+  background: linear-gradient(to right, #f2f4f7 25%, #e9ecf1 37%, #f2f4f7 63% );
+  background-size:400% 100%;
+  animation:shimmer 1.3s infinite;    
+}
+@keyframes shimmer{
+  0% {background-position:100% 0;}
+  100% {background-position:0 0;}
+}
+.productList{
+  background: #F9FAFB;
+  padding: 32px 0 96px;  
+}
+.wrapper{
+  display: grid;
+  grid-template-columns: 256px 1fr;
+  gap:32px;
+}
+.sidebar{
+  display: flex;
+  width: 256px; 
+  padding: 24px;
+  flex-direction: column;
+  border-radius: 16px;
+  background: #FFF;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);  
+}
+.sidebar h3{
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.filterGroup{
+  display: flex;
+  flex-direction: column;
+  gap:24px;
+}
+.filter h4{
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.filter label{
+  color: #4B5563;
+  font-size: 14px;
+  line-height: 20px; /* 142.857% */
+}
+.field{
+  display: flex;
+  gap:12px;
+  align-items: center;
+}
+.field + .field{
+  margin-top: 8px;
+}
+.resetBtn{
+  display: block;
+  height: 36px;
+  line-height: 36px;
+  text-align: center;
+  background: #F3F4F6;
+  border-radius:8px;
+  color: #4B5563;
+  font-size: 14px;
+  line-height: 20px; /* 142.857% */
+}
+.contentHeader{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.right{
+  display: flex;
+  gap:16px;
+  align-items: center;
+}
+.right .total{
+  color: #6B7280;
+  font-size: 14px;
+  line-height: 20px; /* 142.857% */
+}
+.sort{
+  display: flex;
+  width: 134px;
+  height: 36px;
+  align-items: center;
+  padding: 0 33px 0 13px;
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+  background: #EFEFEF;
+}
+.grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:24px;
+  margin-bottom: 32px;
+}
+.pagination{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:8px;
+}
+.pagination .pageBtn{
+  display: flex;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;  
+  border-radius: 8px;
+}
+.pagination .pageBtn:disabled{
+  pointer-events: none;
+  opacity: 0.2;
+}
+
+button.active{
+  background: #3B82F6;
+  color: #fff;
+}
+
+
+@media screen and (max-width:1024px) {
+  .grid{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media screen and (max-width:900px) {
+  .grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width:640px) {
+  .grid{
+    grid-template-columns: 1fr;
+  }
+}
